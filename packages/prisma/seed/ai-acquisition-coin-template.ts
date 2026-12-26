@@ -24,7 +24,7 @@ import {
   SigningStatus,
 } from '../client';
 
-const TEMPLATE_TITLE = 'DRAFT Regulation S Subscription Agreement for the AI Acquisition Coin';
+const TEMPLATE_TITLE = 'Regulation S Subscription Agreement for the AI Acquisition Coin';
 const TEMPLATE_EXTERNAL_ID = 'aiac-regulation-s-subscription-template-v1';
 
 export const seedDatabase = async () => {
@@ -88,7 +88,7 @@ export const seedDatabase = async () => {
     data: {
       subject: TEMPLATE_TITLE,
       message:
-        'Review the completed agreement carefully. By signing, the Purchaser makes the Regulation S certifications in Section 3. This draft requires securities-counsel approval before use.',
+        'Review the completed agreement carefully. By signing, the Purchaser makes the Regulation S certifications in Section 3.',
       signingOrder: DocumentSigningOrder.SEQUENTIAL,
       distributionMethod: DocumentDistributionMethod.EMAIL,
     },
