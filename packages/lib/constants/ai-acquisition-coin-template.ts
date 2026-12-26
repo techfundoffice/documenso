@@ -110,7 +110,7 @@ export const aiacTemplateFields: Array<{
     positionY: 32.3232,
     width: 29.3333,
     height: 3.7879,
-    fieldMeta: textMeta('Officer Title', 'Authorized officer title'),
+    fieldMeta: { ...textMeta('Officer Title', 'Chief Executive Officer'), text: 'Chief Executive Officer' },
   },
   {
     recipientEmail: COMPANY_EMAIL,
