@@ -12,7 +12,7 @@ THIS SUBSCRIPTION AGREEMENT (this "Agreement") is entered into as of [Date] by a
 
 1.3 Purpose of the Coins. The Company will use the money raised to acquire AI companies and traditional businesses that can be converted to AI, and to grow those businesses.
 
-1.4 Use of Proceeds. Proceeds will first reimburse the Company's formation, legal and offering costs, then fund acquisitions and the operation of acquired businesses, as described in [Use of Proceeds Schedule].
+1.4 Use of Proceeds. The Company will use the proceeds of the sale approximately as follows: 80% to acquire AI companies and non-AI companies the Company can convert to AI, and to operate the acquired businesses; 10% to offering costs, including Metaplex Genesis fees and the Company's formation, legal, KYC and signing costs; and 10% to marketing and advertising directed only outside the United States. The Company may reallocate up to 10% of the proceeds among these categories as business needs require.
 
 1.5 Conversion at IPO. If the Company completes an initial public offering, each Coin will convert into shares of the Company at a fixed rate of one share for each Coin (1:1), set at the launch of the sale. Shares received on conversion may be sold once the IPO lockup period ends.
 
