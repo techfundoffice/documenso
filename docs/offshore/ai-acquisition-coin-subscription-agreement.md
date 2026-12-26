@@ -61,7 +61,7 @@ The Purchaser understands that:
 
 6.2 Governing Law. This Agreement is governed by the laws of the State of Delaware, without regard to its conflict-of-laws rules.
 
-6.3 Disputes. Disputes will be resolved by [Courts of Chosen Venue / binding arbitration under Named Rules].
+6.3 Disputes. (a) Arbitration. Except as provided in Sections 6.3(b) through 6.3(d), any dispute arising out of or relating to this Agreement or the Coins will be finally resolved by arbitration administered by the International Centre for Dispute Resolution under its International Arbitration Rules. The seat of arbitration is Los Angeles, California, the language is English, and the tribunal is one arbitrator. Judgment on the award may be entered in any court having jurisdiction. (b) Securities Act Claims. Any claim arising under the Securities Act of 1933 will be brought only in the federal district courts of the United States. (c) Claims as Stockholder. After Coins convert into shares, any claim the Purchaser brings as a stockholder of the Company is governed by the forum provisions of the Company's certificate of incorporation and bylaws. (d) Urgent Relief. Either party may seek temporary, preliminary or injunctive relief from a court of competent jurisdiction to prevent irreparable harm, including to stop a transfer of Coins made in breach of this Agreement, without waiving arbitration.
 
 ## 7. General
 
