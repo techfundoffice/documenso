@@ -2,7 +2,7 @@
 
 DRAFT for securities-counsel review. Not approved for use. Bracketed terms are open.
 
-THIS SUBSCRIPTION AGREEMENT (this "Agreement") is entered into as of [Date] by and between Cloud Computer AI Inc., a [State of Formation] corporation with its principal office at [Company Address] (the "Company"), and [Purchaser Name], a non-U.S. person residing or organized in an Approved Jurisdiction at [Purchaser Address] (the "Purchaser").
+THIS SUBSCRIPTION AGREEMENT (this "Agreement") is entered into as of [Date] by and between Cloud Computer AI Inc., a Delaware corporation with its principal office at [Company Address] (the "Company"), and [Purchaser Name], a non-U.S. person residing or organized in an Approved Jurisdiction at [Purchaser Address] (the "Purchaser").
 
 ## 1. The Coin
 
@@ -59,7 +59,7 @@ The Purchaser understands that:
 
 6.1 Indemnification. The Purchaser will indemnify the Company and its officers, directors and affiliates against losses from any untrue Purchaser certification or any transfer that breaks Section 4.
 
-6.2 Governing Law. This Agreement is governed by the laws of [Governing Law].
+6.2 Governing Law. This Agreement is governed by the laws of the State of Delaware, without regard to its conflict-of-laws rules.
 
 6.3 Disputes. Disputes will be resolved by [Courts of Chosen Venue / binding arbitration under Named Rules].
 
