@@ -1,4 +1,4 @@
-# Regulation S Subscription Agreement for the AI Acquisition Coin
+# Regulation S Subscription Agreement for the Cloud Computer AI Acquisition Coin Initial Coin Offering
 
 THIS SUBSCRIPTION AGREEMENT (this "Agreement") is entered into as of [Date] by and between Cloud Computer AI Inc., a Delaware corporation with its registered office at 8 The Green, Suite R, Dover, Delaware 19901 (the "Company"), and [Purchaser Name], a non-U.S. person residing or organized in an Approved Jurisdiction at [Purchaser Address] (the "Purchaser").
 

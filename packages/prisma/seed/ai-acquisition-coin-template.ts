@@ -24,7 +24,7 @@ import {
   SigningStatus,
 } from '../client';
 
-const TEMPLATE_TITLE = 'Regulation S Subscription Agreement for the AI Acquisition Coin';
+const TEMPLATE_TITLE = 'Regulation S Subscription Agreement for the Cloud Computer AI Acquisition Coin Initial Coin Offering';
 const TEMPLATE_EXTERNAL_ID = 'aiac-regulation-s-subscription-template-v1';
 
 export const seedDatabase = async () => {
@@ -111,7 +111,7 @@ export const seedDatabase = async () => {
       envelopeItems: {
         create: {
           id: prefixedId('envelope_item'),
-          title: 'Regulation S Subscription Agreement for the AI Acquisition Coin',
+          title: 'Regulation S Subscription Agreement for the Cloud Computer AI Acquisition Coin Initial Coin Offering',
           documentDataId: documentData.id,
           order: 1,
         },

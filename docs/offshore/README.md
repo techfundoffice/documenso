@@ -7,7 +7,7 @@ Issuer-supplied offshore materials added to this Documenso fork.
 - `ai-acquisition-coin-subscription-agreement.md` — editable Regulation S-only subscription agreement for the AI Acquisition Coin (AIAC), issued by Cloud Computer AI Inc., with Schedule A.
 - `../../assets/ai-acquisition-coin-subscription-agreement.pdf` — five-page signable agreement (page 4 is the Purchaser execution page, page 5 the Company execution page) loaded by the Prisma seed.
 - `packages/lib/constants/ai-acquisition-coin-template.ts` — the ten signing fields placed over the printed boxes.
-- `packages/prisma/seed/ai-acquisition-coin-template.ts` — creates the template `Regulation S Subscription Agreement for the AI Acquisition Coin`.
+- `packages/prisma/seed/ai-acquisition-coin-template.ts` — creates the template `Regulation S Subscription Agreement for the Cloud Computer AI Acquisition Coin Initial Coin Offering`.
 
 ## Offshore perpetual bond (earlier draft, kept for reference)
 
